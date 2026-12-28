@@ -1,6 +1,6 @@
 # log2learn-python
 
-Welcome to **log2learn-python** — my lifelong journey of learning, building, and exploring Python as a mathematician, data scientist, and AI enthusiast. 📚🐍
+Welcome to **log2learn-python** - my lifelong journey of learning, building, and exploring Python as a mathematician, data scientist, and AI enthusiast. 📚🐍
 
 ## 🧠 Why this repo?
 
