@@ -5,7 +5,7 @@ Welcome to **log2learn-python** - my lifelong journey of learning, building, and
 ## 🧠 Why this repo?
 
 This is not a 100-day challenge.  
-This is an **infinite commitment** — to learn something new in Python every day and log it publicly.
+This is an **infinite commitment** - to learn something new in Python every day and log it publicly.
 
 From **theorems to models**,  
 from **equations to code**,  
