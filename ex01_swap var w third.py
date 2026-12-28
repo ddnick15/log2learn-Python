@@ -5,9 +5,6 @@
 a = int(input("Enter the value of a: "))
 b = int(input("Enter the value of b: "))
 
-
-
-
 # Swap the numbers using temporary variable
 temp = a
 a = b
@@ -16,6 +13,8 @@ b = temp
 # Print the swapped values
 print("value of a:", a)
 print("value of b:", b)
+
+
 
 
 # Python provides a simpler method called tuple unpacking (multiple assignment).
